@@ -1,0 +1,18 @@
+# R files
+.Rhistory
+.RData
+.Rproj.user
+*.RData
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large data files (optional - uncomment if dataset is too large)
+# household_power_consumption.csv
+# household_power_consumption.txt
+household_power_consumption.csv
+household_power_consumption.txt

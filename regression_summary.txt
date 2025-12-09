@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = Total_Power ~ Sub_metering_1 + Sub_metering_2 + 
+    Sub_metering_3 + IsWeekend, data = daily_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-805.38 -212.28  -49.45  135.52 2663.73 
+
+Coefficients:
+                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    3.335e+02  2.262e+01  14.742   <2e-16 ***
+Sub_metering_1 1.063e-01  5.948e-03  17.879   <2e-16 ***
+Sub_metering_2 8.305e-02  4.141e-03  20.057   <2e-16 ***
+Sub_metering_3 9.674e-02  2.364e-03  40.928   <2e-16 ***
+IsWeekend      3.239e+01  1.972e+01   1.643    0.101    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 312.6 on 1428 degrees of freedom
+Multiple R-squared:  0.7353,	Adjusted R-squared:  0.7346 
+F-statistic: 991.9 on 4 and 1428 DF,  p-value: < 2.2e-16
+
